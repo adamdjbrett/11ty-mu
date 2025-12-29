@@ -1,0 +1,14 @@
+{
+  "name": "mu-eleventy",
+  "version": "1.0.0",
+  "description": "Eleventy site with μ css framework",
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-plugin-rss": "^2.0.4"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "μ Eleventy Site",
+  "description": "A simple, brutalist website using μ css framework and Eleventy",
+  "url": "https://example.com",
+  "language": "en",
+  "author": {
+    "name": "Your Name",
+    "email": "hello@example.com",
+    "url": "https://example.com"
+  }
+}

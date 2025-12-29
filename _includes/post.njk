@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{ metadata.language }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="description" content="{{ description or metadata.description }}">
+    <title>{{ title }} - {{ metadata.title }}</title>
+    <link rel="stylesheet" href="/css/mu.css">
+    <link rel="alternate" type="application/atom+xml" title="{{ metadata.title }}" href="/feed/feed.xml">
+  </head>
+  <body>
+    <header>
+      <h1><a href="/" style="text-decoration: none; color: #444;">{{ metadata.title }}</a></h1>
+      <nav>
+        <a href="/">Home</a> | 
+        <a href="/blog/">Blog</a> | 
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <h1>{{ title }}</h1>
+        <p><time datetime="{{ page.date | dateToRfc3339 }}">{{ page.date | dateDisplay }}</time></p>
+        {{ content | safe }}
+      </article>
+      <p><a href="/blog/">← Back to Blog</a></p>
+    </main>
+
+    <footer style="margin-top: 70px; font-size: 12pt; color: #777; text-align: center;">
+      <hr>
+      <p>
+        <em>© {{ page.date.getFullYear() }} {{ metadata.author.name }}</em>
+      </p>
+    </footer>
+  </body>
+</html>
